@@ -2,6 +2,7 @@
 *.log
 *.csv
 *.png
+!preview.png
 *.zip
 *.xlsx
 node_modules/

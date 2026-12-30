@@ -8,6 +8,8 @@ A daily prompt for a minute by the water. A small sail, distant birds and layers
 
 ## 作品与反馈 · Feedback
 
+![三幅免费海景和六种额外配色的小样 · Three free skies and six Afterglow samples](preview.png)
+
 [留言](https://github.com/Dante9k/tide-slip/issues)时可以分享你喜欢的色调或想看到的海景。想了解额外配色系列《余晖》，可在标题中写「余晖」。请勿发布联系方式或支付信息。
 
 Suggest a palette in Issues. For a preview of the extra Afterglow colours, mention Afterglow in the issue title. Please keep contact and payment details private.
