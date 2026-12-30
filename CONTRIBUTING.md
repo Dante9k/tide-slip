@@ -1,0 +1,1 @@
+Suggestions about colours, small-screen layout and wording are welcome. Include the browser, language and steps needed to reproduce a problem. Please leave private information out of issues. Do not send third-party art or unsolicited patches.

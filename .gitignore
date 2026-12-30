@@ -1,0 +1,14 @@
+.env*
+*.log
+*.csv
+*.png
+*.zip
+*.xlsx
+node_modules/
+.venv/
+build/
+dist/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
